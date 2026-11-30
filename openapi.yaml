@@ -2,8 +2,9 @@ openapi: 3.0.4
 info:
   title: Word Opposites
   description: >-
-    Word Opposites looks up direct antonyms for any single input term. Pass an
-    English word to receive an array of contrasting and opposing words.
+    Word Opposites looks up the opposites of any English word across all of its
+    meanings, from Open English WordNet. Pass a word to receive an array of
+    contrasting and opposing words, most direct first.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -20,8 +21,8 @@ paths:
     get:
       summary: Word Opposites
       description: >-
-        Word Opposites is a simple tool for getting the opposites of a word. It
-        returns a list of opposites for the given word.
+        Returns up to five opposites of an English word, across all of its
+        meanings, most direct first.
       operationId: wordopposite
       parameters:
         - name: word
@@ -57,7 +58,7 @@ paths:
                     - cold
                     - cool
                     - chilly
-                    - frozen
+                    - freezing
                     - frigid
         '401':
           description: Your request was not authorized, or your API Key was invalid
