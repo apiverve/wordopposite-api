@@ -1,6 +1,6 @@
 # Word Opposites API
 
-Word Opposites looks up direct antonyms for any single input term. Pass an English word to receive an array of contrasting and opposing words.
+Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, most direct first.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/wordopposite.svg)](https://www.npmjs.com/package/@apiverve/wordopposite)
 
@@ -124,7 +124,7 @@ async function makeRequest() {
       "cold",
       "cool",
       "chilly",
-      "frozen",
+      "freezing",
       "frigid"
     ]
   }
