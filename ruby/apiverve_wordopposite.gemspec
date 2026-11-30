@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_wordopposite"
-  spec.version       = "1.2.6"
+  spec.version       = "1.2.7"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "Word Opposites API - Ruby Client"
-  spec.description   = "Word Opposites looks up direct antonyms for any single input term. Pass an English word to receive an array of contrasting and opposing words."
+  spec.description   = "Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, most direct first."
   spec.homepage      = "https://apiverve.com/marketplace/wordopposite?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
