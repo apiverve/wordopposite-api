@@ -1,6 +1,6 @@
 # Word Opposites API - Ruby Gem
 
-Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, most direct first.
+Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, the word's main meaning first, plus the same opposites grouped by part of speech.
 
 ## Installation
 
@@ -80,6 +80,18 @@ client = APIVerve::Wordopposite::Client.new(
       "chilly",
       "freezing",
       "frigid"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "opposites": [
+          "cold",
+          "cool",
+          "chilly",
+          "freezing",
+          "frigid"
+        ]
+      }
     ]
   }
 }
