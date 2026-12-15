@@ -37,6 +37,18 @@ namespace APIVerve.API.WordOpposites
 
         [JsonProperty("opposites")]
         public string[] Opposites { get; set; }
+
+        [JsonProperty("senses")]
+        public Sense[] Senses { get; set; }
+    }
+
+    public partial class Sense
+    {
+        [JsonProperty("partOfSpeech")]
+        public string PartOfSpeech { get; set; }
+
+        [JsonProperty("opposites")]
+        public string[] Opposites { get; set; }
     }
 
     public partial class Premium
