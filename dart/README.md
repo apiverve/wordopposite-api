@@ -1,6 +1,6 @@
 # Word Opposites API - Dart/Flutter Client
 
-Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, most direct first.
+Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, the word's main meaning first, plus the same opposites grouped by part of speech.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_wordopposite.svg)](https://pub.dev/packages/apiverve_wordopposite)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_wordopposite: ^1.2.7
+  apiverve_wordopposite: ^1.2.8
 ```
 
 Then run:
@@ -59,6 +59,18 @@ void main() async {
       "chilly",
       "freezing",
       "frigid"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "opposites": [
+          "cold",
+          "cool",
+          "chilly",
+          "freezing",
+          "frigid"
+        ]
+      }
     ]
   }
 }

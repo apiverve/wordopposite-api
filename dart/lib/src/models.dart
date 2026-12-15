@@ -58,14 +58,32 @@ class PremiumInfo {
 class WordoppositeData {
   String? word;
   List<String>? opposites;
+  List<WordoppositeDataSensesItem>? senses;
 
   WordoppositeData({
     this.word,
     this.opposites,
+    this.senses,
   });
 
   factory WordoppositeData.fromJson(Map<String, dynamic> json) => WordoppositeData(
       word: json['word'],
+      opposites: (json['opposites'] as List?)?.cast<String>(),
+      senses: (json['senses'] as List?)?.map((e) => WordoppositeDataSensesItem.fromJson(e)).toList(),
+    );
+}
+
+class WordoppositeDataSensesItem {
+  String? partOfSpeech;
+  List<String>? opposites;
+
+  WordoppositeDataSensesItem({
+    this.partOfSpeech,
+    this.opposites,
+  });
+
+  factory WordoppositeDataSensesItem.fromJson(Map<String, dynamic> json) => WordoppositeDataSensesItem(
+      partOfSpeech: json['partOfSpeech'],
       opposites: (json['opposites'] as List?)?.cast<String>(),
     );
 }
