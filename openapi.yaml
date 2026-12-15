@@ -4,7 +4,8 @@ info:
   description: >-
     Word Opposites looks up the opposites of any English word across all of its
     meanings, from Open English WordNet. Pass a word to receive an array of
-    contrasting and opposing words, most direct first.
+    contrasting and opposing words, the word's main meaning first, plus the same
+    opposites grouped by part of speech.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -22,7 +23,7 @@ paths:
       summary: Word Opposites
       description: >-
         Returns up to five opposites of an English word, across all of its
-        meanings, most direct first.
+        meanings, main meaning first, also grouped by part of speech.
       operationId: wordopposite
       parameters:
         - name: word
@@ -60,6 +61,14 @@ paths:
                     - chilly
                     - freezing
                     - frigid
+                  senses:
+                    - partOfSpeech: adjective
+                      opposites:
+                        - cold
+                        - cool
+                        - chilly
+                        - freezing
+                        - frigid
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':

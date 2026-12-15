@@ -1,6 +1,6 @@
 # [Word Opposites API](https://apiverve.com/marketplace/wordopposite?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, most direct first.
+Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, the word&#x27;s main meaning first, plus the same opposites grouped by part of speech.
 
 The Word Opposites API provides a simple, reliable way to integrate word opposites functionality into your applications. Built for developers who need production-ready word opposites capabilities without the complexity of building from scratch.
 
@@ -218,6 +218,18 @@ A real response from the Word Opposites API:
       "chilly",
       "freezing",
       "frigid"
+    ],
+    "senses": [
+      {
+        "partOfSpeech": "adjective",
+        "opposites": [
+          "cold",
+          "cool",
+          "chilly",
+          "freezing",
+          "frigid"
+        ]
+      }
     ]
   }
 }
