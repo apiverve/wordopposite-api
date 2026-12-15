@@ -27,6 +27,12 @@ declare module '@apiverve/wordopposite' {
   interface WordOppositesData {
       word:      null | string;
       opposites: (null | string)[];
+      senses:    Sense[];
+  }
+  
+  interface Sense {
+      partOfSpeech: null | string;
+      opposites:    (null | string)[];
   }
 
   export default class wordoppositeWrapper {
