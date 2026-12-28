@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/wordopposite",
-  "version": "1.2.8",
+  "version": "1.2.9",
   "description": "Word Opposites looks up the opposites of any English word across all of its meanings, from Open English WordNet. Pass a word to receive an array of contrasting and opposing words, the word's main meaning first, plus the same opposites grouped by part of speech.",
   "main": "index.js",
   "types": "index.d.ts",
